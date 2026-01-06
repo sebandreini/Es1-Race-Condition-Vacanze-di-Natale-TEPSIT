@@ -1,0 +1,6 @@
+1) E' possibile accorgrsi della race condition perché osservando la somma degli elementi attesi grazie ai thread
+e il valore finale del Contatore ottenuto con getValore possiamo notare che le cifre non coincidono.
+
+2) Per far funzionare correttamente il programma senza race condition si deve atomizzare il valore++ con il 
+synchronized nel Contatore in modo che solo un Thread alla volta acceda alla risorsa e solo uno può
+gestire quella risorsa.
